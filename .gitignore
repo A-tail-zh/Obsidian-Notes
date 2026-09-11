@@ -1,0 +1,10 @@
+# 大文件/安装包
+*.zip
+*.mmap
+*.msi
+
+# Obsidian 运行时文件
+.obsidian/workspace.json
+
+# Claudian 会话数据
+.claudian/
